@@ -1,0 +1,344 @@
+{
+ "_leia": "Edite aqui quando trocar ministro, presidente ou o salário mínimo. 'oficial' é o nome completo como aparece no Portal da Transparência.",
+ "salario_minimo": {
+  "2026-01-01": 1621,
+  "2027-01-01": 1743
+ },
+ "salario_mensal": 46366.19,
+ "presidencia": [
+  {
+   "nome": "Lula",
+   "cargo": "Presidente da República",
+   "partido": "PT",
+   "fonte": "https://www.planalto.gov.br/ccivil_03/Congresso/DLG/DLG-172-2022.htm"
+  },
+  {
+   "nome": "Geraldo Alckmin",
+   "cargo": "Vice-presidente da República",
+   "partido": "PSB",
+   "fonte": "https://www.planalto.gov.br/ccivil_03/Congresso/DLG/DLG-172-2022.htm"
+  }
+ ],
+ "stf": [
+  {
+   "nome": "Edson Fachin",
+   "gabinete": "GABINETE DA PRESIDÊNCIA",
+   "oficial": "LUIZ EDSON FACHIN",
+   "presidente": 1
+  },
+  {
+   "nome": "Alexandre de Moraes",
+   "gabinete": "GABINETE MINISTRO ALEXANDRE DE MORAES",
+   "oficial": "ALEXANDRE DE MORAES"
+  },
+  {
+   "nome": "Gilmar Mendes",
+   "gabinete": "GABINETE MINISTRO GILMAR MENDES",
+   "oficial": "GILMAR FERREIRA MENDES"
+  },
+  {
+   "nome": "Cármen Lúcia",
+   "gabinete": "GABINETE MINISTRA CÁRMEN LÚCIA",
+   "g": "f",
+   "oficial": "CÁRMEN LÚCIA ANTUNES ROCHA"
+  },
+  {
+   "nome": "Dias Toffoli",
+   "gabinete": "GABINETE MINISTRO DIAS TOFFOLI",
+   "oficial": "JOSÉ ANTONIO DIAS TOFFOLI"
+  },
+  {
+   "nome": "Luiz Fux",
+   "gabinete": "GABINETE MINISTRO LUIZ FUX",
+   "oficial": "LUIZ FUX"
+  },
+  {
+   "nome": "Nunes Marques",
+   "gabinete": "GABINETE MINISTRO NUNES MARQUES",
+   "oficial": "KASSIO NUNES MARQUES"
+  },
+  {
+   "nome": "André Mendonça",
+   "gabinete": "GABINETE MINISTRO ANDRÉ MENDONÇA",
+   "oficial": "ANDRÉ LUIZ DE ALMEIDA MENDONÇA"
+  },
+  {
+   "nome": "Cristiano Zanin",
+   "gabinete": "GABINETE MINISTRO CRISTIANO ZANIN",
+   "oficial": "CRISTIANO ZANIN MARTINS"
+  },
+  {
+   "nome": "Flávio Dino",
+   "gabinete": "GABINETE MINISTRO FLAVIO DINO",
+   "oficial": "FLÁVIO DINO DE CASTRO E COSTA"
+  }
+ ],
+ "ministros": [
+  {
+   "nome": "André de Paula",
+   "cargo": "Ministro: Agricultura e Pecuária",
+   "partido": "PSD",
+   "posse": "2026-04",
+   "oficial": "ANDRE CARLOS ALVES DE PAULA FILHO"
+  },
+  {
+   "nome": "Vladimir Lima",
+   "cargo": "Ministro: Cidades",
+   "partido": "",
+   "posse": "2026-04",
+   "oficial": "ANTONIO VLADIMIR MOURA LIMA"
+  },
+  {
+   "nome": "Luciana Santos",
+   "cargo": "Ministra: Ciência, Tecnologia e Inovação",
+   "partido": "PCdoB",
+   "posse": "2023-01",
+   "oficial": "LUCIANA BARBOSA DE OLIVEIRA SANTOS"
+  },
+  {
+   "nome": "Frederico Siqueira",
+   "cargo": "Ministro: Comunicações",
+   "partido": "",
+   "posse": "2025-04",
+   "oficial": "FREDERICO DE SIQUEIRA FILHO"
+  },
+  {
+   "nome": "Margareth Menezes",
+   "cargo": "Ministra: Cultura",
+   "partido": "",
+   "posse": "2023-01",
+   "oficial": "MARGARETH MENEZES DA PURIFICACAO COSTA"
+  },
+  {
+   "nome": "José Múcio",
+   "cargo": "Ministro: Defesa",
+   "partido": "",
+   "posse": "2023-01",
+   "oficial": "JOSE MUCIO MONTEIRO FILHO"
+  },
+  {
+   "nome": "Fernanda Machiaveli",
+   "cargo": "Ministra: Desenvolvimento Agrário",
+   "partido": "",
+   "posse": "2026-04",
+   "oficial": "FERNANDA MACHIAVELI MORAO DE OLIVEIRA"
+  },
+  {
+   "nome": "Márcio Elias Rosa",
+   "cargo": "Ministro: Desenvolvimento, Indústria e Comércio",
+   "partido": "",
+   "posse": "2026-04",
+   "oficial": "MARCIO FERNANDO ELIAS ROSA"
+  },
+  {
+   "nome": "Wellington Dias",
+   "cargo": "Ministro: Desenvolvimento Social",
+   "partido": "PT",
+   "posse": "2023-01",
+   "oficial": "JOSE WELLINGTON BARROSO DE ARAUJO DIAS"
+  },
+  {
+   "nome": "Janine Mello",
+   "cargo": "Ministra: Direitos Humanos",
+   "partido": "",
+   "posse": "2026-04",
+   "oficial": "JANINE MELLO DOS SANTOS"
+  },
+  {
+   "nome": "Leonardo Barchini",
+   "cargo": "Ministro: Educação",
+   "partido": "",
+   "posse": "2026-04",
+   "oficial": "LEONARDO OSVALDO BARCHINI ROSA"
+  },
+  {
+   "nome": "Paulo Henrique Pereira",
+   "cargo": "Ministro: Empreendedorismo",
+   "partido": "",
+   "posse": "2026-05",
+   "oficial": "PAULO HENRIQUE RODRIGUES PEREIRA"
+  },
+  {
+   "nome": "Paulo Henrique Cordeiro",
+   "cargo": "Ministro: Esporte",
+   "partido": "",
+   "posse": "2026-04",
+   "oficial": "PAULO HENRIQUE PERNA CORDEIRO"
+  },
+  {
+   "nome": "Dario Durigan",
+   "cargo": "Ministro: Fazenda",
+   "partido": "",
+   "posse": "2026-04",
+   "oficial": "DARIO CARNEVALLI DURIGAN"
+  },
+  {
+   "nome": "Esther Dweck",
+   "cargo": "Ministra: Gestão e Inovação",
+   "partido": "",
+   "posse": "2023-01",
+   "oficial": "ESTHER DWECK"
+  },
+  {
+   "nome": "Rachel Barros",
+   "cargo": "Ministra: Igualdade Racial",
+   "partido": "",
+   "posse": "2026-04",
+   "oficial": "RACHEL BARROS DE OLIVEIRA"
+  },
+  {
+   "nome": "Waldez Góes",
+   "cargo": "Ministro: Integração e Desenvolvimento Regional",
+   "partido": "PDT",
+   "posse": "2023-01",
+   "oficial": "ANTONIO WALDEZ GOES DA SILVA"
+  },
+  {
+   "nome": "Wellington César Lima e Silva",
+   "cargo": "Ministro: Justiça e Segurança Pública",
+   "partido": "",
+   "posse": "2026-02",
+   "oficial": "WELLINGTON CESAR LIMA E SILVA"
+  },
+  {
+   "nome": "João Paulo Capobianco",
+   "cargo": "Ministro: Meio Ambiente",
+   "partido": "",
+   "posse": "2026-04",
+   "oficial": "JOAO PAULO RIBEIRO CAPOBIANCO"
+  },
+  {
+   "nome": "Alexandre Silveira",
+   "cargo": "Ministro: Minas e Energia",
+   "partido": "PSD",
+   "posse": "2023-01",
+   "oficial": "ALEXANDRE SILVEIRA DE OLIVEIRA"
+  },
+  {
+   "nome": "Márcia Lopes",
+   "cargo": "Ministra: Mulheres",
+   "partido": "PT",
+   "posse": "2025-05",
+   "oficial": "MARCIA HELENA CARVALHO LOPES"
+  },
+  {
+   "nome": "Rivetla Edipo Cruz",
+   "cargo": "Ministro: Pesca e Aquicultura",
+   "partido": "",
+   "posse": "2026-04",
+   "oficial": "RIVETLA EDIPO ARAUJO CRUZ"
+  },
+  {
+   "nome": "Bruno Moretti",
+   "cargo": "Ministro: Planejamento e Orçamento",
+   "partido": "",
+   "posse": "2026-04",
+   "oficial": "BRUNO MORETTI"
+  },
+  {
+   "nome": "Tomé Franca",
+   "cargo": "Ministro: Portos e Aeroportos",
+   "partido": "",
+   "posse": "2026-04",
+   "oficial": "TOME BARROS MONTEIRO DA FRANCA"
+  },
+  {
+   "nome": "Eloy Terena",
+   "cargo": "Ministro: Povos Indígenas",
+   "partido": "",
+   "posse": "2026-04",
+   "oficial": "LUIZ HENRIQUE ELOY AMADO"
+  },
+  {
+   "nome": "Wolney Queiroz",
+   "cargo": "Ministro: Previdência Social",
+   "partido": "PDT",
+   "posse": "2025-05",
+   "oficial": "WOLNEY QUEIROZ MACIEL"
+  },
+  {
+   "nome": "Mauro Vieira",
+   "cargo": "Ministro: Relações Exteriores",
+   "partido": "",
+   "posse": "2023-01",
+   "oficial": "MAURO LUIZ IECKER VIEIRA"
+  },
+  {
+   "nome": "Alexandre Padilha",
+   "cargo": "Ministro: Saúde",
+   "partido": "PT",
+   "posse": "2025-03",
+   "oficial": "ALEXANDRE ROCHA SANTOS PADILHA"
+  },
+  {
+   "nome": "Luiz Marinho",
+   "cargo": "Ministro: Trabalho e Emprego",
+   "partido": "PT",
+   "posse": "2023-01",
+   "oficial": "LUIZ MARINHO"
+  },
+  {
+   "nome": "George Santoro",
+   "cargo": "Ministro: Transportes",
+   "partido": "",
+   "posse": "2026-04",
+   "oficial": "GEORGE ANDRE PALERMO SANTORO"
+  },
+  {
+   "nome": "Gustavo Feliciano",
+   "cargo": "Ministro: Turismo",
+   "partido": "",
+   "posse": "2026-01",
+   "oficial": "GUSTAVO COSTA FELICIANO"
+  },
+  {
+   "nome": "Jorge Messias",
+   "cargo": "Chefe da Advocacia-Geral da União",
+   "partido": "PT",
+   "posse": "2023-01",
+   "oficial": "JORGE RODRIGO ARAUJO MESSIAS"
+  },
+  {
+   "nome": "Vinícius de Carvalho",
+   "cargo": "Ministro: Controladoria-Geral da União",
+   "partido": "",
+   "posse": "2023-01",
+   "oficial": "VINICIUS MARQUES DE CARVALHO"
+  },
+  {
+   "nome": "Miriam Belchior",
+   "cargo": "Ministra: Casa Civil",
+   "partido": "PT",
+   "posse": "2026-04",
+   "oficial": "MIRIAM APARECIDA BELCHIOR"
+  },
+  {
+   "nome": "General Amaro",
+   "cargo": "Ministro: Segurança Institucional (GSI)",
+   "partido": "",
+   "posse": "2023-05",
+   "oficial": "MARCOS ANTONIO AMARO DOS SANTOS"
+  },
+  {
+   "nome": "Guilherme Boulos",
+   "cargo": "Ministro: Secretaria-Geral",
+   "partido": "PSOL",
+   "posse": "2025-11",
+   "oficial": "GUILHERME CASTRO BOULOS"
+  },
+  {
+   "nome": "Sidônio Palmeira",
+   "cargo": "Ministro: Comunicação Social (Secom)",
+   "partido": "",
+   "posse": "2025-01",
+   "oficial": "SIDONIO CARDOSO PALMEIRA"
+  },
+  {
+   "nome": "José Guimarães",
+   "cargo": "Ministro: Relações Institucionais",
+   "partido": "PT",
+   "posse": "2026-04",
+   "oficial": "JOSE NOBRE GUIMARAES"
+  }
+ ]
+}
