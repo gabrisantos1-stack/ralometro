@@ -16,7 +16,7 @@ jobs:
   robo:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v7
         with: { ref: main }
@@ -30,7 +30,7 @@ jobs:
           git diff --cached --quiet || (git commit -m "Dados atualizados" && git push)
   publicar:
     needs: robo
-    if: ${{ !cancelled() && needs.robo.result != 'failure' }}
+    if: ${{ always() }}   # o site vai ao ar mesmo se o robô falhar: fica com os últimos dados bons
     runs-on: ubuntu-latest
     environment:
       name: github-pages

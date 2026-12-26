@@ -2,7 +2,7 @@
 """Robô do Ralômetro: baixa dados oficiais e gera dados/politicos.json.
 Só usa a biblioteca padrão do Python. Rodar:  python3 robo/atualizar.py
 Se uma fonte falhar, o grupo dela mantém os dados da última coleta boa."""
-import csv, io, json, re, sys, time, zipfile, unicodedata, tempfile, datetime as dt, html
+import csv, io, json, re, socket, sys, time, zipfile, unicodedata, tempfile, datetime as dt, html
 import urllib.request, urllib.parse
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
@@ -15,8 +15,23 @@ SALARIO = CONF["salario_mensal"]          # teto: deputado, senador, ministro, p
 SAL_ANO = round(SALARIO * 13, 2)          # 12 meses + 13º
 HOJE = dt.date.today()
 
+PRAZO = [float("inf")]      # hora limite do grupo atual: fonte lenta não pode segurar o robô
+LIMITE = 12 * 60
+HOSTS = {}                  # servidor -> respondeu?
+def alcanca(host):
+    """Testa uma vez se o servidor aceita conexão. Alguns sites do governo recusam os computadores do GitHub."""
+    if urllib.request.getproxies().get("https"): return True
+    if host not in HOSTS:
+        for i in range(3):
+            try: socket.create_connection((host, 443), 12).close(); HOSTS[host] = True; break
+            except OSError as e: HOSTS[host] = False; time.sleep(2)
+        print(f"  {host}: {'respondeu' if HOSTS[host] else 'NÃO respondeu'}")
+    return HOSTS[host]
 def baixa(url, tent=4, espera=90):
+    h = urllib.parse.urlsplit(url).hostname
+    if not alcanca(h): raise RuntimeError(f"{h} não aceita conexão daqui")
     for i in range(tent):
+        if time.time() > PRAZO[0]: raise RuntimeError("passou do tempo limite do grupo")
         try:
             r = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Ralometro; dados abertos)"})
             with urllib.request.urlopen(r, timeout=espera) as f: return f.read()
@@ -42,7 +57,12 @@ def camara():
     lista = bj("https://dadosabertos.camara.leg.br/api/v2/deputados?itens=600&ordem=ASC&ordenarPor=nome")["dados"]
     # até setembro a janela de 12 meses pode começar dois anos atrás
     anos = (HOJE.year - 2, HOJE.year - 1, HOJE.year) if HOJE.month <= 9 else (HOJE.year - 1, HOJE.year)
+    parou = []
     def pagina(d):
+        if parou: raise RuntimeError("câmara: " + parou[0])
+        try: return pagina_(d)
+        except Exception as e: parou.append(repr(e)); raise
+    def pagina_(d):
         verba = {}
         for a in anos:
             try: t = baixa(f"https://www.camara.leg.br/deputados/{d['id']}/verba-gabinete?ano={a}", tent=2 if a == HOJE.year and HOJE.month <= 3 else 5).decode("utf-8", "ignore")
@@ -227,7 +247,7 @@ def main():
     MIN = {"dep": 480, "sen": 75, "min": 20, "stf": 9, "pre": 2}
     so = sys.argv[1:]
     for cod, fn in (("pre", presidencia), ("stf", stf), ("sen", senado), ("min", ministros), ("dep", camara)):
-        t0 = time.time()
+        t0 = time.time(); PRAZO[0] = t0 + LIMITE
         try:
             if so and cod not in so: raise RuntimeError("pulado")
             ps, per = fn()
@@ -248,4 +268,6 @@ def main():
     SAIDA.write_text(json.dumps(J, ensure_ascii=False, separators=(",", ":")), "utf-8")
     print("gravado:", len(todos), "nomes; falhas:", falhas or "nenhuma")
     if len(falhas) >= 3: sys.exit(1)
-if __name__ == "__main__": main()
+if __name__ == "__main__":
+    sys.stdout.reconfigure(line_buffering=True)
+    main()
